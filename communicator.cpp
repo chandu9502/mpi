@@ -1,17 +1,3 @@
-/****************************************************************
-****
- **** This program file is part of the book
- **** `Parallel programming for Science and Engineering'
- **** by Victor Eijkhout, eijkhout@tacc.utexas.edu
- ****
- **** copyright Victor Eijkhout 2012-9
- ****
- **** MPI Exercise for the use of Comm_rank/size
- ****
- **** Adapted by Christoph Schober 2024-05
- ****
- ****************************************************************/
-
 #include <iostream>
 #include <mpi.h>
 

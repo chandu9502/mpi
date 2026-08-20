@@ -43,9 +43,7 @@ int main() {
     std::vector<double> localVec(elements_per_proc);
 
     // Exercise 1
-    // -- Distribute the vector to all processes
-    // Hint: To use a std::vector in MPI-calls, you have to use vec.data() instead
-    // of &vec
+    // -- Distribute the vector to all processe
     MPI_Scatter(myRandomDoubles.data(),elements_per_proc,MPI_DOUBLE,localVec.data(),elements_per_proc,MPI_DOUBLE,0,comm);
     /**** Your code here ****/
 
